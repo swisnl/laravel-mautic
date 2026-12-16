@@ -35,6 +35,9 @@ final class Psr18GuzzleAdapter implements GuzzleHttpClientInterface
         throw new NotImplementedException(__METHOD__.'() is not implemented.');
     }
 
+    /**
+     * Part of the Guzzle 7 ClientInterface; removed from the interface in Guzzle 8.
+     */
     public function getConfig(?string $option = null): void
     {
         throw new NotImplementedException(__METHOD__.'() is not implemented.');
